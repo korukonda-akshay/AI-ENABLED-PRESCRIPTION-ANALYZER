@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "187610468389",
+    "project_id": "prescription-scanner-7ad4d",
+    "storage_bucket": "prescription-scanner-7ad4d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187610468389:android:070c8f6b6aae022542afcc",
+        "android_client_info": {
+          "package_name": "com.anonymous.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdnFwye1T-J0ZlciwxQUctxXDcAgTXWKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
